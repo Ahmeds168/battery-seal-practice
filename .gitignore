@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Hardhat generated files
+artifacts/
+cache/
+
+# Sensitive information
+.env
+.env.*
+
+# Test coverage
+coverage/
+coverage.json
+
+# macOS
+.DS_Store
